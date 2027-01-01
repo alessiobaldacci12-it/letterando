@@ -5,12 +5,10 @@
   --text-serif: #1c3144;
   --text-muted: #64748b;
   --border-color: #ebdcd0;
-  
+
   --color-unwordle: #059669;
-  --color-syllable: #d946ef;
   --color-pipipopo: #d97706;
   --color-parola: #7c3aed;
-  --color-stato: #2563eb;
   --color-provincia: #059669;
   --color-indovina-stato: #0284c7;
   --color-polygonle: #0d9488;
@@ -223,16 +221,10 @@ body {
 .card-unwordle .card-icon { color: var(--color-unwordle); }
 .card-unwordle .play-btn { color: var(--color-unwordle); }
 
-.card-syllable .card-icon { color: var(--color-syllable); }
-.card-syllable .play-btn { color: var(--color-syllable); }
-
 .card-pipipopo .play-btn { color: var(--color-pipipopo); }
 
 .card-parola .card-icon { color: var(--color-parola); }
 .card-parola .play-btn { color: var(--color-parola); }
-
-.card-stato .card-icon { color: var(--color-stato); }
-.card-stato .play-btn { color: var(--color-stato); }
 
 .card-provincia .play-btn { color: var(--color-provincia); }
 
@@ -270,7 +262,7 @@ body {
 }
 
 .footer-contact a {
-  color: var(--color-stato);
+  color: #2563eb;
   text-decoration: underline;
   font-weight: 700;
   transition: color 0.2s ease;
@@ -377,5 +369,132 @@ body {
 @media (max-width: 600px) {
   .main-logo {
     max-width: 360px;
+  }
+}
+
+/* Tagline sotto il logo */
+.tagline {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.tagline strong {
+  color: var(--text-dark);
+}
+
+/* Gioco in evidenza: Pipi / Popo */
+.hero-card {
+  width: 100%;
+  background: #ffffff;
+  border: 2px solid #f2c94c;
+  border-radius: 26px;
+  padding: 28px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+  box-shadow: 0 14px 32px -10px rgba(217, 119, 6, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 38px -10px rgba(217, 119, 6, 0.32);
+}
+
+.hero-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #b8860b;
+}
+
+.hero-text h2 {
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin: 6px 0;
+}
+
+.hero-text .pipi { color: #d9a400; }
+.hero-text .popo { color: #7a4a21; }
+
+.hero-text p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.55;
+  max-width: 420px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.hero-btn {
+  background: #3d2b1f;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  padding: 12px 22px;
+  border-radius: 30px;
+}
+
+.card-meta {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.hero-chain {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.hero-chain span {
+  background: #fcf6ed;
+  border: 1px solid #ebdcd0;
+  border-radius: 10px;
+  padding: 6px 18px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-align: center;
+  color: #7c6252;
+}
+
+.hero-chain .hero-chain-final {
+  background: #e7f6e3;
+  border-color: #bfe3b4;
+  color: #2e7d32;
+}
+
+/* Schede geografia più larghe */
+.card-wide {
+  flex: 1 1 420px;
+  max-width: 498px;
+}
+
+@media (max-width: 700px) {
+  .hero-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+  }
+  .hero-chain {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .hero-text h2 {
+    font-size: 2rem;
   }
 }

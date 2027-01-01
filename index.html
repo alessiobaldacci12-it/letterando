@@ -4,7 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LETTERANDO - Giochi di Parole e Geografia</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Letterando: sei sfide quotidiane di parole e geografia. Pipi / Popo, UnWordle, La Parola Misteriosa, Polygonle, La Provincia Misteriosa e Indovina lo Stato. Gratis, senza pubblicità, una nuova sfida ogni giorno.">
+  <link rel="canonical" href="https://www.letterando.it/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Letterando">
+  <meta property="og:title" content="LETTERANDO - Giochi di Parole e Geografia">
+  <meta property="og:description" content="Sei sfide al giorno, di parole e geografia. Gratis, senza pubblicità.">
+  <meta property="og:url" content="https://www.letterando.it/">
+  <meta property="og:image" content="https://www.letterando.it/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css?v=20270101">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
@@ -22,10 +32,28 @@
 
     <!-- Header & Banner -->
     <header class="main-header">
-      <img src="logo.png" alt="LETTERANDO - Giochi di Parole e Logica" class="main-logo">
+      <img src="logo.png" alt="LETTERANDO - Giochi di Parole e Geografia" class="main-logo">
+      <p class="tagline">Sei sfide al giorno, di parole e geografia.<br>
+      <strong>Gratis, senza pubblicità.</strong> Una nuova sfida ogni giorno a mezzanotte.</p>
     </header>
 
     <main class="content-sections">
+
+      <!-- GIOCO IN EVIDENZA -->
+      <a href="http://pipipopo.letterando.it/" class="hero-card">
+        <div class="hero-text">
+          <span class="hero-badge">INIZIA DA QUI</span>
+          <h2><span class="pipi">PIPI</span> / <span class="popo">POPO</span> 💩</h2>
+          <p>Cambia una lettera alla volta e arriva a destinazione. Ce la fai in poche mosse?</p>
+          <div class="hero-actions">
+            <span class="hero-btn">Gioca la sfida di oggi &rarr;</span>
+            <span class="card-meta">Giornaliera + Infinita · circa 2 minuti</span>
+          </div>
+        </div>
+        <div class="hero-chain" aria-hidden="true">
+          <span>DONO</span><span>DONI</span><span>PONI</span><span>PINI</span><span class="hero-chain-final">PIPI</span>
+        </div>
+      </a>
 
       <!-- SEZIONE 1: GIOCHI DI PAROLE E LOGICA -->
       <section class="game-category">
@@ -33,9 +61,9 @@
           <span>🔠</span> Giochi di Parole e Logica
         </h2>
 
-        <div class="games-grid grid-words">
-          <!-- Card 1: UnWordle Ita -->
-          <a href="http://unwordle.letterando.it/" class="game-card card-unwordle" target="_blank" rel="noopener">
+        <div class="games-grid">
+          <!-- Card: UnWordle Ita -->
+          <a href="http://unwordle.letterando.it/" class="game-card card-unwordle">
             <div class="card-banner">
               <div class="card-icon">
                 <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -50,43 +78,14 @@
             </div>
             <div class="card-content">
               <h2>UnWordle Ita</h2>
-              <p>Ricostruisci la griglia al contrario partendo dalla soluzione finale.</p>
+              <p>La griglia al contrario: parti dalla soluzione finale e ricostruisci le parole dai colori.</p>
+              <span class="card-meta">Giornaliera + Infinita</span>
               <span class="play-btn">Gioca ora &rarr;</span>
             </div>
           </a>
 
-          <!-- Card 2: Syllable-ITA -->
-          <a href="http://syllable.letterando.it/" class="game-card card-syllable" target="_blank" rel="noopener">
-            <div class="card-banner">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 7h16M4 12h16M4 17h10"></path>
-                </svg>
-              </div>
-              <span class="badge">SILLABE</span>
-            </div>
-            <div class="card-content">
-              <h2>Syllable-ITA</h2>
-              <p>Metti alla prova la tua abilità con le sillabe e la composizione delle parole.</p>
-              <span class="play-btn">Gioca ora &rarr;</span>
-            </div>
-          </a>
-
-          <!-- Card 3: Pipi/Popo -->
-          <a href="http://pipipopo.letterando.it/" class="game-card card-pipipopo" target="_blank" rel="noopener">
-            <div class="card-banner">
-              <div class="card-icon poop-emoji">💩</div>
-              <span class="badge">CATENA DI PAROLE</span>
-            </div>
-            <div class="card-content">
-              <h2>Pipi / Popo</h2>
-              <p>Passa da una parola all'altra cambiando una sola lettera alla volta... arriva a fare la pipì e la popò!</p>
-              <span class="play-btn">Gioca ora &rarr;</span>
-            </div>
-          </a>
-
-          <!-- Card 4: La Parola Misteriosa -->
-          <a href="http://parola-misteriosa.letterando.it/" class="game-card card-parola" target="_blank" rel="noopener">
+          <!-- Card: La Parola Misteriosa -->
+          <a href="http://parola-misteriosa.letterando.it/" class="game-card card-parola">
             <div class="card-banner">
               <div class="card-icon">
                 <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -95,17 +94,18 @@
                   <path d="M11 8v6M8 11h6"></path>
                 </svg>
               </div>
-              <span class="badge">CLASSICO</span>
+              <span class="badge">ALLA CIECA</span>
             </div>
             <div class="card-content">
               <h2>La Parola Misteriosa</h2>
-              <p>Indovina la parola segreta in 10 tentativi con l'aiuto dei colori.</p>
+              <p>10 tentativi per la parola segreta, ma sai solo quanti verdi, gialli e rossi hai fatto.</p>
+              <span class="card-meta">Giornaliera + Infinita</span>
               <span class="play-btn">Gioca ora &rarr;</span>
             </div>
           </a>
 
-          <!-- Card 5: Polygonle Ita -->
-          <a href="http://polygonle.letterando.it/" class="game-card card-polygonle" target="_blank" rel="noopener">
+          <!-- Card: Polygonle Ita -->
+          <a href="http://polygonle.letterando.it/" class="game-card card-polygonle">
             <div class="card-banner">
               <div class="card-icon">
                 <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -116,7 +116,8 @@
             </div>
             <div class="card-content">
               <h2>Polygonle Ita</h2>
-              <p>Indovina la parola nascosta esplorando i collegamenti geometrici tra le lettere.</p>
+              <p>Una parola di 7 lettere, con le lettere uguali collegate da simboli geometrici.</p>
+              <span class="card-meta">Giornaliera + Allenamento</span>
               <span class="play-btn">Gioca ora &rarr;</span>
             </div>
           </a>
@@ -130,22 +131,22 @@
         </h2>
 
         <div class="games-grid">
-
-          <!-- Card 6: La Provincia Misteriosa -->
-          <a href="http://provincia-misteriosa.letterando.it/" class="game-card card-provincia" target="_blank" rel="noopener">
+          <!-- Card: La Provincia Misteriosa -->
+          <a href="http://provincia-misteriosa.letterando.it/" class="game-card card-provincia card-wide">
             <div class="card-banner">
               <div class="card-icon flag-emoji">🇮🇹</div>
-              <span class="badge">GEOGRAFIA</span>
+              <span class="badge">ITALIA</span>
             </div>
             <div class="card-content">
               <h2>La Provincia Misteriosa</h2>
-              <p>Metti alla prova le tue conoscenze e indovina la provincia italiana misteriosa.</p>
+              <p>Segui la rotta sulla mappa: a ogni tentativo distanza, direzione e termometro.</p>
+              <span class="card-meta">Giornaliera + Infinita</span>
               <span class="play-btn">Gioca ora &rarr;</span>
             </div>
           </a>
 
-          <!-- Card 7: Indovina lo Stato -->
-          <a href="https://indovinalostato.letterando.it" class="game-card card-indovina-stato" target="_blank" rel="noopener">
+          <!-- Card: Indovina lo Stato -->
+          <a href="https://indovinalostato.letterando.it" class="game-card card-indovina-stato card-wide">
             <div class="card-banner">
               <div class="card-icon">
                 <svg viewBox="0 0 24 24" width="34" height="34" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -153,11 +154,12 @@
                   <circle cx="12" cy="10" r="3"></circle>
                 </svg>
               </div>
-              <span class="badge">GEOGRAFIA</span>
+              <span class="badge">MONDO</span>
             </div>
             <div class="card-content">
               <h2>Indovina lo Stato</h2>
-              <p>Indovina lo Stato in base agli indizi. Hai 10 tentativi!</p>
+              <p>Lo Stato segreto, indizio dopo indizio: hai 10 tentativi per arrivarci.</p>
+              <span class="card-meta">Giornaliera + Infinita</span>
               <span class="play-btn">Gioca ora &rarr;</span>
             </div>
           </a>
@@ -170,7 +172,7 @@
     <footer class="main-footer">
       <p>LETTERANDO &copy; 2027 &bull; Realizzato con passione per gli amanti dei rompicapo da Alessio Baldacci</p>
       <p class="footer-contact">
-        Per collaborazioni, informazioni e segnalazione parole: 
+        Per collaborazioni, informazioni e segnalazione parole:
         <a href="mailto:alessiobaldacci12@gmail.com">alessiobaldacci12@gmail.com</a>
       </p>
     </footer>
